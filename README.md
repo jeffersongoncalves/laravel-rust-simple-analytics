@@ -2,6 +2,10 @@
 
 # Laravel Rust Simple Analytics
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-simple-analytics?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-simple-analytics/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-simple-analytics?style=flat-square)](LICENSE.md)
+
 [Simple Analytics script](https://www.simpleanalytics.com) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-simple-analytics](https://github.com/jeffersongoncalves/laravel-simple-analytics). The settings live in the same `settings` rows (group `simple_analytics`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
